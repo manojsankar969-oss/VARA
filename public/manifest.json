@@ -1,0 +1,16 @@
+{
+  "name": "Vara Grand | Ultra Premium Women's PG & Co-Living",
+  "short_name": "Vara Grand",
+  "description": "Ultra-luxury co-living at Vara Grand Women's PG in SR Nagar, Hyderabad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9F9FB",
+  "theme_color": "#F9F9FB",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
